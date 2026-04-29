@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HIMALAYAN HORIZONS — Cultural Tours in Nepal</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@300;400&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/nav.css">
+  <link rel="stylesheet" href="css/booking.css">
+  <link rel="stylesheet" href="css/tours.css">
+  <link rel="stylesheet" href="css/console.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <div class="mega-nav">
+    <div class="nav-container">
+      <div class="logo">🏔️ HIMALAYAN<br>HORIZONS</div>
+      <div class="nav-grid">
+        <a href="index.html" class="nav-item">HOME</a>
+        <a href="trekking.html" class="nav-item">TREKKING</a>
+        <a href="cultural.html" class="nav-item active">CULTURAL</a>
+        <a href="wildlife.html" class="nav-item">WILDLIFE</a>
+        <a href="luxury.html" class="nav-item">LUXURY</a>
+        <a href="short-treks.html" class="nav-item">SHORT TREKS</a>
+        <a href="peak-climbing.html" class="nav-item">PEAK CLIMBING</a>
+        <a href="heli-tours.html" class="nav-item">HELI TOURS</a>
+        <a href="yoga-retreat.html" class="nav-item">YOGA RETREAT</a>
+        <a href="festivals.html" class="nav-item">FESTIVALS</a>
+        <a href="volunteer.html" class="nav-item">VOLUNTEER</a>
+        <a href="contact.html" class="nav-item">CONTACT</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="booking-panel" id="booking-panel">
+    <div class="booking-header">
+      <span><i class="fas fa-terminal"></i> BOOKING TERMINAL</span>
+      <span>v2.0</span>
+    </div>
+    <div class="cart-status">⚡ CART: <span id="cart-count">0</span> items</div>
+    <div id="cart-items-container"><div class="empty-cart-msg">No items in cart.</div></div>
+    <div class="cart-divider"></div>
+    <div class="total-price" id="cart-total">TOTAL: NPR 0</div>
+    <button id="checkout-btn" class="checkout-cmd-btn"><i class="fas fa-hourglass-half"></i> PROCESS ORDER (CMD)</button>
+    <div class="backend-indicator"><span class="blink-dot"></span> backend@himalayan:~/bookings$</div>
+  </div>
+
+  <section class="page-header">
+    <div class="page-header-content">
+      <h1>🕌 CULTURAL JOURNEYS</h1>
+      <p>Immerse yourself in Nepal's rich heritage — temples, festivals, and living traditions</p>
+    </div>
+  </section>
+
+  <section class="tour-section">
+    <div class="tour-grid" id="cultural-grid"></div>
+  </section>
+
+  <div class="backend-console" id="backend-console">
+    <div class="console-header">
+      <span><i class="fas fa-terminal"></i> backend@himalayan:~/logs$</span>
+      <span>— cultural module active —</span>
+    </div>
+    <div id="console-log">
+      <div class="console-line">[CULTURAL] 8 UNESCO World Heritage tours available</div>
+      <div class="console-line">[LOCAL] Expert storyteller guides from each region</div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-brand"><div class="footer-logo">HIMALAYAN HORIZONS</div><p>Curated journeys beyond the map — since 2012</p></div>
+      <div class="footer-links"><a href="#">Privacy Policy</a><a href="#">Terms</a><a href="#">Booking Policy</a></div>
+      <div class="footer-copy">© 2026 Himalayan Horizons. Made with ❤️ in Nepal</div>
+    </div>
+  </footer>
+
+  <script src="js/tour-data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/console-logger.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

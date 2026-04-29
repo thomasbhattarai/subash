@@ -3,99 +3,104 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HIMALAYAN HORIZONS — Nepal Luxury Travel Platform</title>
-
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@300;400&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <title>Himalayan Horizons | Premium Nepal Travel</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-
-  <!-- Stylesheets -->
   <link rel="stylesheet" href="css/base.css">
-  <link rel="stylesheet" href="css/nav.css">
-  <link rel="stylesheet" href="css/booking.css">
-  <link rel="stylesheet" href="css/tours.css">
-  <link rel="stylesheet" href="css/console.css">
-  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
 </head>
 <body>
 
-  <!-- MEGA NAVIGATION: 12 ITEMS -->
-  <div class="mega-nav">
+  <!-- Navigation Bar - 12 Items -->
+  <nav class="main-nav">
     <div class="nav-container">
-      <div class="logo">🏔️ HIMALAYAN<br>HORIZONS</div>
-      <div class="nav-grid">
-        <a href="index.html" class="nav-item active">HOME</a>
-        <a href="trekking.html" class="nav-item">TREKKING</a>
-        <a href="cultural.html" class="nav-item">CULTURAL</a>
-        <a href="wildlife.html" class="nav-item">WILDLIFE</a>
-        <a href="luxury.html" class="nav-item">LUXURY</a>
-        <a href="short-treks.html" class="nav-item">SHORT TREKS</a>
-        <a href="peak-climbing.html" class="nav-item">PEAK CLIMBING</a>
-        <a href="heli-tours.html" class="nav-item">HELI TOURS</a>
-        <a href="yoga-retreat.html" class="nav-item">YOGA RETREAT</a>
-        <a href="festivals.html" class="nav-item">FESTIVALS</a>
-        <a href="volunteer.html" class="nav-item">VOLUNTEER</a>
-        <a href="contact.html" class="nav-item">CONTACT</a>
+      <div class="logo">
+        <i class="fas fa-mountain"></i>
+        <span>HIMALAYAN<br>HORIZONS</span>
       </div>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="active">HOME</a></li>
+        <li><a href="trekking.html">TREKKING</a></li>
+        <li><a href="cultural.html">CULTURAL</a></li>
+        <li><a href="wildlife.html">WILDLIFE</a></li>
+        <li><a href="luxury.html">LUXURY</a></li>
+        <li><a href="short-treks.html">SHORT TREKS</a></li>
+        <li><a href="peak-climbing.html">PEAK CLIMBING</a></li>
+        <li><a href="heli-tours.html">HELI TOURS</a></li>
+        <li><a href="yoga-retreat.html">YOGA RETREAT</a></li>
+        <li><a href="festivals.html">FESTIVALS</a></li>
+        <li><a href="volunteer.html">VOLUNTEER</a></li>
+        <li><a href="contact.html">CONTACT</a></li>
+      </ul>
     </div>
-  </div>
+  </nav>
 
   <!-- Hero Section -->
-  <section class="hero" id="home-section">
-    <div class="hero-overlay"></div>
+  <section class="hero">
     <div class="hero-content">
-      <div class="hero-tag">EST. 2012 — NEPAL'S FINEST</div>
-      <h1>BEYOND THE <span>HIMALAYAS</span></h1>
-      <p class="hero-sub">Curated journeys across the roof of the world. Book via terminal — pay on arrival.</p>
-      <div class="hero-badge">
-        <span class="cmd-badge">$> ./book --tour "Everest Base Camp"</span>
+      <div class="hero-badge">EST. 2012 — NEPAL'S PREMIER TRAVEL HOUSE</div>
+      <h1>BEYOND THE<br><span>HIMALAYAS</span></h1>
+      <p>Curated journeys across the roof of the world. Authentic experiences, expert guides, and lifetime memories.</p>
+      <div class="hero-buttons">
+        <a href="#featured" class="btn-primary">Explore Tours</a>
+        <a href="trekking.html" class="btn-outline">View Treks</a>
       </div>
     </div>
     <div class="hero-stats">
-      <div class="stat"><span class="stat-num">30+</span><span class="stat-label">Destinations</span></div>
-      <div class="stat"><span class="stat-num">5K+</span><span class="stat-label">Travelers</span></div>
-      <div class="stat"><span class="stat-num">99%</span><span class="stat-label">Satisfaction</span></div>
+      <div class="stat"><span class="stat-number">30+</span><span class="stat-label">Destinations</span></div>
+      <div class="stat"><span class="stat-number">5,000+</span><span class="stat-label">Happy Travelers</span></div>
+      <div class="stat"><span class="stat-number">99%</span><span class="stat-label">Satisfaction</span></div>
+      <div class="stat"><span class="stat-number">12+</span><span class="stat-label">Years Experience</span></div>
     </div>
   </section>
 
-  <!-- Floating Booking Panel -->
-  <div class="booking-panel" id="booking-panel">
-    <div class="booking-header">
-      <span><i class="fas fa-terminal"></i> BOOKING TERMINAL</span>
-      <span>v2.0</span>
+  <!-- Booking Sidebar -->
+  <div class="booking-sidebar" id="bookingSidebar">
+    <div class="sidebar-header">
+      <i class="fas fa-terminal"></i>
+      <h3>BOOKING TERMINAL</h3>
+      <span class="sidebar-badge">CMD</span>
     </div>
-    <div class="cart-status">⚡ CART: <span id="cart-count">0</span> items</div>
-    <div id="cart-items-container">
-      <div class="empty-cart-msg">No items in cart.<br>Click 'Book via CMD' on any tour.</div>
+    <div class="cart-status">
+      <i class="fas fa-shopping-cart"></i>
+      <span id="cartCount">0</span> items in cart
     </div>
-    <div class="cart-divider"></div>
-    <div class="total-price" id="cart-total">TOTAL: NPR 0</div>
-    <button id="checkout-btn" class="checkout-cmd-btn">
-      <i class="fas fa-hourglass-half"></i> PROCESS ORDER (CMD)
+    <div id="cartItemsList" class="cart-items">
+      <div class="empty-cart">Your cart is empty. Click "Book Now" on any tour.</div>
+    </div>
+    <div class="cart-total">
+      <span>TOTAL</span>
+      <span id="cartTotalAmount">NPR 0</span>
+    </div>
+    <button id="checkoutBtn" class="btn-checkout">
+      <i class="fas fa-hourglass-half"></i> PROCESS ORDER
     </button>
-    <div class="backend-indicator">
-      <span class="blink-dot"></span> backend@himalayan:~/bookings$
+    <div class="backend-status">
+      <span class="status-dot"></span>
+      backend@himalayan:~/ready
     </div>
   </div>
 
-  <!-- Featured Tours Section -->
-  <section class="tour-section" id="featured-section">
+  <!-- Featured Tours -->
+  <section id="featured" class="section">
     <div class="section-header">
-      <h2 class="section-title">🌟 FEATURED EXPERIENCES</h2>
-      <p class="section-sub">Hand-picked adventures for the discerning traveler</p>
+      <h2 class="section-title">FEATURED EXPERIENCES</h2>
+      <p class="section-subtitle">Hand-picked adventures for the discerning traveler</p>
     </div>
-    <div class="tour-grid" id="featured-grid"></div>
+    <div class="tour-grid" id="featuredGrid"></div>
   </section>
 
   <!-- Why Choose Us -->
-  <section class="why-us-section">
+  <section class="section bg-dark">
     <div class="section-header">
-      <h2 class="section-title">✨ WHY TRAVEL WITH US</h2>
-      <p class="section-sub">Decades of expertise, local connections, and unwavering commitment</p>
+      <h2 class="section-title">WHY TRAVEL WITH US</h2>
+      <p class="section-subtitle">Decades of expertise, local connections, and unwavering commitment</p>
     </div>
     <div class="features-grid">
       <div class="feature-card">
-        <i class="fas fa-mountain"></i>
+        <i class="fas fa-user-tie"></i>
         <h3>Local Experts</h3>
         <p>All guides are certified, English-speaking locals with 10+ years experience</p>
       </div>
@@ -117,47 +122,116 @@
     </div>
   </section>
 
+  <!-- Testimonials -->
+  <section class="section">
+    <div class="section-header">
+      <h2 class="section-title">TRAVELER STORIES</h2>
+      <p class="section-subtitle">What our guests say about their Himalayan journey</p>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"The Everest Base Camp trek was life-changing. Our guide was incredibly knowledgeable about the local culture and mountains. Everything was perfectly organized from start to finish."</p>
+        <div class="testimonial-author">
+          <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Sarah">
+          <div>
+            <strong>Sarah Johnson</strong>
+            <span>EBC Trek, Oct 2025</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"Kathmandu Valley cultural tour exceeded expectations. The guides showed us hidden temples and explained the symbolism behind every monument. Truly transformative."</p>
+        <div class="testimonial-author">
+          <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Michael">
+          <div>
+            <strong>Michael Chen</strong>
+            <span>Cultural Tour, Mar 2025</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"Chitwan jungle safari was incredible! Saw rhinos, elephants, and crocodiles. The luxury lodge had amazing sunset views over the Rapti River."</p>
+        <div class="testimonial-author">
+          <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="Emma">
+          <div>
+            <strong>Emma Williams</strong>
+            <span>Chitwan Safari, Apr 2025</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Backend Console -->
-  <div class="backend-console" id="backend-console">
+  <div class="backend-console">
     <div class="console-header">
       <span><i class="fas fa-terminal"></i> backend@himalayan:~/logs$</span>
       <span>— live transaction log —</span>
     </div>
-    <div id="console-log">
-      <div class="console-line">[SYSTEM] Himalayan Horizons backend initialized</div>
+    <div id="consoleLog" class="console-content">
+      <div class="console-line">[SYSTEM] Himalayan Horizons backend v3.0 initialized</div>
       <div class="console-line">[API] Loaded 35+ bookable tours across 12 categories</div>
-      <div class="console-line">[CMD] Ready for booking commands...</div>
+      <div class="console-line">[DATABASE] Connection established to booking engine</div>
+      <div class="console-line">[CMD] Ready for booking commands. Select a tour to begin.</div>
     </div>
   </div>
 
   <!-- Footer -->
   <footer>
     <div class="footer-content">
-      <div class="footer-brand">
-        <div class="footer-logo">HIMALAYAN HORIZONS</div>
-        <p>Curated journeys beyond the map — since 2012</p>
+      <div class="footer-column">
+        <div class="footer-logo">
+          <i class="fas fa-mountain"></i>
+          <span>HIMALAYAN HORIZONS</span>
+        </div>
+        <p>Curated journeys beyond the map — since 2012. We believe travel is the most powerful force for empathy, growth, and wonder.</p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
       </div>
-      <div class="footer-links">
-        <a href="#">Privacy Policy</a>
-        <a href="#">Terms of Service</a>
-        <a href="#">Booking Policy</a>
-        <a href="#">Travel Insurance</a>
+      <div class="footer-column">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="trekking.html">Trekking Tours</a></li>
+          <li><a href="cultural.html">Cultural Tours</a></li>
+          <li><a href="wildlife.html">Wildlife Safaris</a></li>
+          <li><a href="luxury.html">Luxury Escapes</a></li>
+          <li><a href="peak-climbing.html">Peak Climbing</a></li>
+        </ul>
       </div>
-      <div class="footer-copy">© 2026 Himalayan Horizons. All rights reserved. | Made with ❤️ in Nepal</div>
+      <div class="footer-column">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">Booking Policy</a></li>
+          <li><a href="#">Cancellation Policy</a></li>
+          <li><a href="#">Travel Insurance</a></li>
+          <li><a href="#">Visa Information</a></li>
+          <li><a href="#">FAQs</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>Contact Us</h4>
+        <ul class="contact-info">
+          <li><i class="fas fa-map-marker-alt"></i> Thamel, Kathmandu, Nepal</li>
+          <li><i class="fas fa-phone"></i> +977 9841XXXXXX</li>
+          <li><i class="fas fa-envelope"></i> bookings@himalayanhorizons.com</li>
+          <li><i class="fab fa-whatsapp"></i> +977 9818XXXXXX</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Himalayan Horizons. All rights reserved. | Made with <i class="fas fa-heart"></i> in Nepal</p>
     </div>
   </footer>
 
-  <script src="js/tour-data.js"></script>
+  <script src="js/data.js"></script>
   <script src="js/cart.js"></script>
-  <script src="js/console-logger.js"></script>
   <script src="js/main.js"></script>
-  <script>
-    // Load featured tours on homepage
-    document.addEventListener('DOMContentLoaded', function() {
-      if (typeof renderFeaturedTours === 'function') {
-        renderFeaturedTours();
-      }
-    });
-  </script>
 </body>
 </html>
