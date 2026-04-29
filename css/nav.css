@@ -1,0 +1,55 @@
+/* ============================================================
+   NAV.CSS — Navigation Bar
+   ============================================================ */
+
+nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 28px 60px;
+  transition: background 0.4s, backdrop-filter 0.4s;
+}
+
+/* Logo */
+.nav-logo {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.8rem;
+  letter-spacing: 0.2em;
+  line-height: 1.2;
+  color: var(--cream);
+}
+
+/* Links */
+.nav-links {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+}
+
+.nav-links a {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  color: var(--smoke);
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: color 0.3s;
+}
+.nav-links a:hover {
+  color: var(--gold);
+}
+
+/* Scrolled state — applied via JS */
+nav.scrolled {
+  background: rgba(26, 42, 47, 0.92);
+  backdrop-filter: blur(12px);
+}
+
+/* Mobile */
+@media (max-width: 900px) {
+  nav { padding: 24px; }
+  .nav-links { display: none; }
+}
