@@ -3,26 +3,28 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HIMALAYAN HORIZONS — Peak Climbing Nepal</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@300;400&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <title>Peak Climbing | Himalayan Horizons</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
   <link rel="stylesheet" href="css/base.css">
-  <link rel="stylesheet" href="css/nav.css">
-  <link rel="stylesheet" href="css/booking.css">
-  <link rel="stylesheet" href="css/tours.css">
-  <link rel="stylesheet" href="css/console.css">
-  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
 </head>
 <body>
-  <div class="mega-nav"><!-- same --></div>
-  <div class="booking-panel" id="booking-panel"><!-- same --></div>
-  <section class="page-header"><div class="page-header-content"><h1>⛰️ PEAK CLIMBING</h1><p>Island Peak, Mera Peak, Lobuche East — expedition-ready</p></div></section>
-  <section class="tour-section"><div class="tour-grid" id="peak-grid"></div></section>
-  <div class="backend-console"><div class="console-header"><span><i class="fas fa-terminal"></i> backend@himalayan:~/logs$</span></div><div id="console-log"><div class="console-line">[PEAK CLIMBING] IFMGA certified guides, complete gear support</div></div></div>
-  <footer><!-- same --></footer>
-  <script src="js/tour-data.js"></script>
+  <nav class="main-nav"><!-- same --></nav>
+  <div class="booking-sidebar" id="bookingSidebar"></div>
+  <section class="page-header">
+    <div class="page-header-content">
+      <h1><i class="fas fa-mountain-sun"></i> PEAK CLIMBING</h1>
+      <p>Island Peak (6,189m), Mera Peak (6,476m), Lobuche East (6,119m) — expedition-ready packages with IFMGA certified guides.</p>
+    </div>
+  </section>
+  <section class="section"><div class="tour-grid" id="peakGrid"></div></section>
+  <div class="backend-console"><div class="console-header"><span><i class="fas fa-terminal"></i> backend@himalayan:~/logs$</span><span>— peak climbing module —</span></div></div>
+  <footer></footer>
+  <script src="js/data.js"></script>
   <script src="js/cart.js"></script>
-  <script src="js/console-logger.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

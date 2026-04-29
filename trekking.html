@@ -3,107 +3,62 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HIMALAYAN HORIZONS — Trekking in Nepal</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@300;400&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <title>Trekking Tours | Himalayan Horizons</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
   <link rel="stylesheet" href="css/base.css">
-  <link rel="stylesheet" href="css/nav.css">
-  <link rel="stylesheet" href="css/booking.css">
-  <link rel="stylesheet" href="css/tours.css">
-  <link rel="stylesheet" href="css/console.css">
-  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
 </head>
 <body>
 
-  <div class="mega-nav">
+  <nav class="main-nav">
     <div class="nav-container">
-      <div class="logo">🏔️ HIMALAYAN<br>HORIZONS</div>
-      <div class="nav-grid">
-        <a href="index.html" class="nav-item">HOME</a>
-        <a href="trekking.html" class="nav-item active">TREKKING</a>
-        <a href="cultural.html" class="nav-item">CULTURAL</a>
-        <a href="wildlife.html" class="nav-item">WILDLIFE</a>
-        <a href="luxury.html" class="nav-item">LUXURY</a>
-        <a href="short-treks.html" class="nav-item">SHORT TREKS</a>
-        <a href="peak-climbing.html" class="nav-item">PEAK CLIMBING</a>
-        <a href="heli-tours.html" class="nav-item">HELI TOURS</a>
-        <a href="yoga-retreat.html" class="nav-item">YOGA RETREAT</a>
-        <a href="festivals.html" class="nav-item">FESTIVALS</a>
-        <a href="volunteer.html" class="nav-item">VOLUNTEER</a>
-        <a href="contact.html" class="nav-item">CONTACT</a>
-      </div>
+      <div class="logo"><i class="fas fa-mountain"></i><span>HIMALAYAN<br>HORIZONS</span></div>
+      <ul class="nav-menu">
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="trekking.html" class="active">TREKKING</a></li>
+        <li><a href="cultural.html">CULTURAL</a></li>
+        <li><a href="wildlife.html">WILDLIFE</a></li>
+        <li><a href="luxury.html">LUXURY</a></li>
+        <li><a href="short-treks.html">SHORT TREKS</a></li>
+        <li><a href="peak-climbing.html">PEAK CLIMBING</a></li>
+        <li><a href="heli-tours.html">HELI TOURS</a></li>
+        <li><a href="yoga-retreat.html">YOGA RETREAT</a></li>
+        <li><a href="festivals.html">FESTIVALS</a></li>
+        <li><a href="volunteer.html">VOLUNTEER</a></li>
+        <li><a href="contact.html">CONTACT</a></li>
+      </ul>
     </div>
-  </div>
+  </nav>
 
-  <div class="booking-panel" id="booking-panel">
-    <div class="booking-header">
-      <span><i class="fas fa-terminal"></i> BOOKING TERMINAL</span>
-      <span>v2.0</span>
-    </div>
-    <div class="cart-status">⚡ CART: <span id="cart-count">0</span> items</div>
-    <div id="cart-items-container">
-      <div class="empty-cart-msg">No items in cart.</div>
-    </div>
-    <div class="cart-divider"></div>
-    <div class="total-price" id="cart-total">TOTAL: NPR 0</div>
-    <button id="checkout-btn" class="checkout-cmd-btn">
-      <i class="fas fa-hourglass-half"></i> PROCESS ORDER (CMD)
-    </button>
-    <div class="backend-indicator">
-      <span class="blink-dot"></span> backend@himalayan:~/bookings$
-    </div>
-  </div>
+  <div class="booking-sidebar" id="bookingSidebar"><!-- sidebar content loaded by JS --></div>
 
   <section class="page-header">
     <div class="page-header-content">
-      <h1>🏔️ EPIC TREKS</h1>
-      <p>High-altitude adventures through the world's most spectacular mountain landscapes</p>
+      <h1><i class="fas fa-hiking"></i> EPIC TREKS</h1>
+      <p>High-altitude adventures through the world's most spectacular mountain landscapes. All treks include expert local guides, porter support, and comprehensive safety equipment.</p>
     </div>
   </section>
 
-  <section class="tour-section">
-    <div class="tour-grid" id="trekking-grid"></div>
+  <section class="section">
+    <div class="tour-grid" id="trekkingGrid"></div>
   </section>
 
-  <div class="backend-console" id="backend-console">
-    <div class="console-header">
-      <span><i class="fas fa-terminal"></i> backend@himalayan:~/logs$</span>
-      <span>— trekking module active —</span>
-    </div>
-    <div id="console-log">
+  <div class="backend-console">
+    <div class="console-header"><span><i class="fas fa-terminal"></i> backend@himalayan:~/logs$</span><span>— trekking module —</span></div>
+    <div id="consoleLog" class="console-content">
       <div class="console-line">[TREKKING] Loading 12 epic trekking routes</div>
       <div class="console-line">[GUIDES] 45+ certified high-altitude guides available</div>
+      <div class="console-line">[SEASON] Autumn & Spring departures now open</div>
     </div>
   </div>
 
-  <footer>
-    <div class="footer-content">
-      <div class="footer-brand">
-        <div class="footer-logo">HIMALAYAN HORIZONS</div>
-        <p>Curated journeys beyond the map — since 2012</p>
-      </div>
-      <div class="footer-links">
-        <a href="#">Privacy Policy</a>
-        <a href="#">Terms of Service</a>
-        <a href="#">Booking Policy</a>
-        <a href="#">Travel Insurance</a>
-      </div>
-      <div class="footer-copy">© 2026 Himalayan Horizons. All rights reserved. | Made with ❤️ in Nepal</div>
-    </div>
-  </footer>
+  <footer><!-- same as index --></footer>
 
-  <script src="js/tour-data.js"></script>
+  <script src="js/data.js"></script>
   <script src="js/cart.js"></script>
-  <script src="js/console-logger.js"></script>
-  <script>
-    document.addEventListener('DOMContentLoaded', function() {
-      if (typeof renderTrekkingTours === 'function') {
-        renderTrekkingTours();
-      } else if (typeof window.renderTrekkingTours === 'function') {
-        window.renderTrekkingTours();
-      }
-    });
-  </script>
   <script src="js/main.js"></script>
 </body>
 </html>

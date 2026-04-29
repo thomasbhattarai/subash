@@ -3,57 +3,36 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HIMALAYAN HORIZONS — Wildlife Safaris Nepal</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@300;400&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <title>Wildlife Safaris | Himalayan Horizons</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
   <link rel="stylesheet" href="css/base.css">
-  <link rel="stylesheet" href="css/nav.css">
-  <link rel="stylesheet" href="css/booking.css">
-  <link rel="stylesheet" href="css/tours.css">
-  <link rel="stylesheet" href="css/console.css">
-  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
 </head>
 <body>
 
-  <div class="mega-nav">
-    <div class="nav-container">
-      <div class="logo">🏔️ HIMALAYAN<br>HORIZONS</div>
-      <div class="nav-grid">
-        <a href="index.html" class="nav-item">HOME</a>
-        <a href="trekking.html" class="nav-item">TREKKING</a>
-        <a href="cultural.html" class="nav-item">CULTURAL</a>
-        <a href="wildlife.html" class="nav-item active">WILDLIFE</a>
-        <a href="luxury.html" class="nav-item">LUXURY</a>
-        <a href="short-treks.html" class="nav-item">SHORT TREKS</a>
-        <a href="peak-climbing.html" class="nav-item">PEAK CLIMBING</a>
-        <a href="heli-tours.html" class="nav-item">HELI TOURS</a>
-        <a href="yoga-retreat.html" class="nav-item">YOGA RETREAT</a>
-        <a href="festivals.html" class="nav-item">FESTIVALS</a>
-        <a href="volunteer.html" class="nav-item">VOLUNTEER</a>
-        <a href="contact.html" class="nav-item">CONTACT</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="booking-panel" id="booking-panel"><!-- same as other pages --></div>
+  <nav class="main-nav"><!-- same navigation --></nav>
+  <div class="booking-sidebar" id="bookingSidebar"></div>
 
   <section class="page-header">
     <div class="page-header-content">
-      <h1>🐘 WILDLIFE SAFARIS</h1>
-      <p>Jungle expeditions in Chitwan, Bardia, and Koshi Tappu</p>
+      <h1><i class="fas fa-paw"></i> WILDLIFE SAFARIS</h1>
+      <p>Jungle expeditions in Chitwan National Park, Bardia National Park, and Koshi Tappu Wildlife Reserve. Spot one-horned rhinos, Bengal tigers, elephants, and over 500 bird species.</p>
     </div>
   </section>
 
-  <section class="tour-section"><div class="tour-grid" id="wildlife-grid"></div></section>
+  <section class="section"><div class="tour-grid" id="wildlifeGrid"></div></section>
 
-  <div class="backend-console"><div class="console-header"><span><i class="fas fa-terminal"></i> backend@himalayan:~/logs$</span><span>— wildlife module active —</span></div>
-  <div id="console-log"><div class="console-line">[WILDLIFE] Bengal tigers, one-horned rhinos, and elephant safaris</div></div></div>
+  <div class="backend-console">
+    <div class="console-header"><span><i class="fas fa-terminal"></i> backend@himalayan:~/logs$</span><span>— wildlife module —</span></div>
+    <div id="consoleLog" class="console-content"><div class="console-line">[WILDLIFE] 6 safari packages | Best season: Oct-Mar</div></div>
+  </div>
 
-  <footer><!-- same footer --></footer>
-
-  <script src="js/tour-data.js"></script>
+  <footer></footer>
+  <script src="js/data.js"></script>
   <script src="js/cart.js"></script>
-  <script src="js/console-logger.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
